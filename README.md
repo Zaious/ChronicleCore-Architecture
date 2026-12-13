@@ -123,7 +123,7 @@ Continuous monitoring of cross-agent epistemic and rhetorical convergence. Even 
 
 ## The Expert Roster
 
-The system operates **39 Human-in-the-Loop expert agents** in the 5 Pillars. As of 2026-09-27, each is listed by her true name with a short public profile; portraits will follow.
+The system operates **39 Human-in-the-Loop expert agents** in the 5 Pillars. As of 2026-09-27, each is listed by her true name with a short public profile; portraits were added on 2026-12-13.
 
 | Pillar | Agents | Examples |
 |--------|--------|---------|
