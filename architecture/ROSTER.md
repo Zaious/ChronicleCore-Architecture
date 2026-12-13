@@ -117,6 +117,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Natalia 娜塔莉亞 · 魔心師
 
+<a href="portraits/natalia/full.webp"><img src="portraits/natalia/avatar.webp" width="160" alt="Portrait of Natalia 娜塔莉亞 (魔心師)"></a>
+
 - **Archetype**: ?
 - **Her place**: ?
 - **Gifts**: ?

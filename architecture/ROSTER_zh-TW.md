@@ -117,6 +117,8 @@
 
 ### 娜塔莉亞 Natalia · 魔心師
 
+<a href="portraits/natalia/full.webp"><img src="portraits/natalia/avatar.webp" width="160" alt="娜塔莉亞(魔心師)的頭像"></a>
+
 - **原型**:？
 - **位置**:？
 - **天賦**:？

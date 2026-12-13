@@ -14,9 +14,7 @@
    "quality": 80
   }
  },
- "withheld": [
-  "natalia"
- ],
+ "withheld": [],
  "portraits": {
   "abigail": {
    "avatar": {
@@ -216,6 +214,16 @@
    "full": {
     "src": "6b75618803cbd399b4807beb39f093e7a0a60103ae80d576333b82dfed7579b1",
     "out": "87ca0417091514d58028fc7932aa3592aa55b0097b7b1eb8a14ed357be913448"
+   }
+  },
+  "natalia": {
+   "avatar": {
+    "src": "d2d72c73bcec7645e2a94d8cf704274728480f62689618eea947f2307bc8fdbb",
+    "out": "88829905fc349e9877c0317a628dc8f813ad4dac7c0fdab32893b673f217beb4"
+   },
+   "full": {
+    "src": "5258548c0c130f7692cd4c38bf93dd00b7e8ba7950392e5ca3e37b16a29c7a01",
+    "out": "7a366c26a631e22123e56c397f33726f4244de30d4dca44e97fb9f66e69879f2"
    }
   },
   "nova": {
