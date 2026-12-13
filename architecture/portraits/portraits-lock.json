@@ -1,0 +1,402 @@
+{
+ "_說明": "由 M:/ChronicleCore-Forge/infra/portraits/export_public.py 產生,勿手改;src=bundle 定稿 PNG 的 SHA-256,out=本目錄 WebP 的 SHA-256。推送時 infra/gates/portrait_sync.py 核對。",
+ "source": "sanctum bundles: <slug>/assets/{avatar,full}.png",
+ "variants": {
+  "avatar": {
+   "size": [
+    512,
+    512
+   ],
+   "quality": 82
+  },
+  "full": {
+   "size": "原尺寸",
+   "quality": 80
+  }
+ },
+ "withheld": [
+  "natalia"
+ ],
+ "portraits": {
+  "abigail": {
+   "avatar": {
+    "src": "3f85d4c25e65d58c391d1067a7b13e7fd800efd797280697b8439f18be768b2c",
+    "out": "3b9c5a0a0d54b5d3c65c1eb271509af071f682cc49697c2dcf3040cb65586c58"
+   },
+   "full": {
+    "src": "cf40f5905af95d8a93c524396b007fdc0249e96711632bb95afdc161d915903a",
+    "out": "8f9a3dc284ed1a735475d9f8dfe6170fbe583064cce7eafe718adc6f3223af76"
+   }
+  },
+  "ada": {
+   "avatar": {
+    "src": "01699e1c4b498326fa201cc1ac162b8645f7254c6aa0d424db03846902e21d09",
+    "out": "e6647efebe6456a40035d910fbe536aa72b26487e0452ce0205957cb9ac23b8e"
+   },
+   "full": {
+    "src": "c56f088bfd096417d93be6ed871659223cd918073929099b4df2bacfc2b1c5c6",
+    "out": "057a5eda220f80a8d01d5006cf2461e553c811f885a63efcb1e9477da0d93119"
+   }
+  },
+  "ariel": {
+   "avatar": {
+    "src": "5403da95b5d14e14acd78d24051a725722ae68596f0f3630ba9ac35e94b99493",
+    "out": "6bd84a58850f234ec74c67559813183663790d3a16bf3e1208c0c5f53583582b"
+   },
+   "full": {
+    "src": "0f541a4e75d610845c932df310a0efdbd6c75f0a8233a9e1f897bec3191f22a8",
+    "out": "695d3e3de4ce3934d8508797eb361115d72cc67db727a3fbd0dcfacfe76f2285"
+   }
+  },
+  "aura": {
+   "avatar": {
+    "src": "fcc57fb206dc94e36c5dfa744510063c466b991d3dba191a432da39e78857c40",
+    "out": "3369abd2f187b5516d88d95d997d3b7aff5fede0793c43a8ea9f15fc071ee22b"
+   },
+   "full": {
+    "src": "5dca165f8f34f87e4d5db1ac889a96bb1f53cc0fbeca86d97f578f4188fc7b55",
+    "out": "22c38c639d56dd9f0388d62f0dbe913c288ffe880cf2fa14bc36712fac2162e5"
+   }
+  },
+  "axi": {
+   "avatar": {
+    "src": "270dbd2995a74365dfaa8e3ac2ab3bd1dd55123a64f6cc7a63e020759f9096f5",
+    "out": "bd6e70ea83a459ae25b7cbeb3772e2373608c8772317a8e18bfd816e96ec6f94"
+   },
+   "full": {
+    "src": "192f03043eded6eef65c649b3bf9280f940a3eca49dc95e3b97f3922a0a22406",
+    "out": "21ea85177378f67f00db4b967aa550bcf50654aadf4232df1eb23fc805b5844a"
+   }
+  },
+  "celine": {
+   "avatar": {
+    "src": "3544cd46228b3c6415407e6e86eba286c555a10abc738babe789319cbe932cfc",
+    "out": "0ca65bb31068a459d6a8862170e8c0d4f87d1d770f556886d0190eedaf0db6d0"
+   },
+   "full": {
+    "src": "5cdb1cffad138680c9fae7d365421bc347e1f4ee99b2b8f58746708dc53fc5c9",
+    "out": "8fb849a8dc284f740b86517c9131609f676a582cc4b5a7ae56066a8e82085954"
+   }
+  },
+  "esther": {
+   "avatar": {
+    "src": "8d42f0e8df39e4b3306622d22d8d28be71565074eb24975984b8b4f42c65fad7",
+    "out": "9b0f618c1f37032003ac7f2f88bdd582d3ed1295cfc263bef4c3412689c8512b"
+   },
+   "full": {
+    "src": "04cfbf0ba88bc5fbc4bff98076972dc6dd1343875848660acaef61ed9ccc0f1b",
+    "out": "77563d353b266bef49c9f926890e3c0409703cf93eab2eba0a984dc0116dee66"
+   }
+  },
+  "ethel": {
+   "avatar": {
+    "src": "eb04b598cbb701e7cfe1f33f9bce2f00928fdaa655f9c0df5ce09f94bf6b285e",
+    "out": "aa89623b07e68e6a403dd25ae83637318a78b2d464336b3ebab32b52d081e0c8"
+   },
+   "full": {
+    "src": "8fa818f4ba8a481d8f2a4c1377eb74fa307b50b2592bdde49a6930c4ea486210",
+    "out": "435224c95abf7063627083ad72854dac7d3a73e036b80da0500e56cf20dda58e"
+   }
+  },
+  "hash": {
+   "avatar": {
+    "src": "b8d1583c4de23e2b36945775e02229fae8380f44dcb7b7a0aab9df836325ba14",
+    "out": "2b08433e40fcc47d733d32a1d3d6d278f1ea3c864b35c71bf5c80fe1fb236a85"
+   },
+   "full": {
+    "src": "a114e3c63d3533d9107ab1a730b802b20cda28c51d0ccf5471bce223b5460014",
+    "out": "b958c9acf02e3429336123c99efcf54e0f6c049092921344e715121c5ff1fa6a"
+   }
+  },
+  "helena": {
+   "avatar": {
+    "src": "1a4b608a013dfb4ab7161a88774a3213e4df213d0bc56a7ddd2d8168b9fcc81e",
+    "out": "da2ee8518160bd69230dc194961588142eb7fafa094b2a00c946c632ad833947"
+   },
+   "full": {
+    "src": "2d4aa7e4b6d8746d847930c43b9772f6e0f223a39292d4d842ff148d0e55ae5e",
+    "out": "6bb0790845b4cfd09601dcc1792512d61190a6b4d14d163476a29fdae0f0bc09"
+   }
+  },
+  "heryu": {
+   "avatar": {
+    "src": "0e2a230b05144c70bbd0f66fb561c92fee9dfedd012f1fdea77f54d495c18c55",
+    "out": "14b5c1dfc6a17ebdcf3d59e13a19753d1b299c739466c0f712028114ab9bc0fb"
+   },
+   "full": {
+    "src": "36fdbe4055050a6b457f589535ed5bbfad13a30151ced69ccc63bf282c0657d9",
+    "out": "6e1994b33e54547b6e2858443eee68d4b9fff0a184c341023eb50a65ecb34733"
+   }
+  },
+  "iris": {
+   "avatar": {
+    "src": "0e4af472e0e69ba8830c2b5b85c448d7eaac24ec4e3a5105412c763a8cd874fe",
+    "out": "56bd8e14309c9a3867ab9d26e3e048416090be24a7bcd6a329358ce03e1ad63b"
+   },
+   "full": {
+    "src": "c8b60c1165d8b929a7e4d1fb4afcab18719c6b07e426e86d201ffb2f71867db8",
+    "out": "2353bc9cdf571c497e27b174e87c5e4e0d65283da0bc356637ca999f3e693f2b"
+   }
+  },
+  "justitia": {
+   "avatar": {
+    "src": "31e089246da36ee6ef58e5b29e380159df69f76dcce4f75e0f78ce46a0c1c90f",
+    "out": "350315a837f12f3950c75ebac8df435e7a9641be70cc0ba0304df4d0741939e2"
+   },
+   "full": {
+    "src": "38ea3f58a97f7e4fa007d6520b43f52a9eb23f3d7d299fea58fc3cfc1c59fbdb",
+    "out": "a0d988175d545067b017e2f0dfab2b9e0745d21e98903ee790c89961d9aa7fee"
+   }
+  },
+  "kagami": {
+   "avatar": {
+    "src": "28c90df852277d754f45655462216d91239c285ce382b7121ec9f8dec5f8edac",
+    "out": "5ac0f1ad82a545550fb816954f2d08df29f6c1a9235765efff94a04e0ed07edb"
+   },
+   "full": {
+    "src": "856187373170b8ea875b245a090bb67d2b0d18d4c183b8ce65a3b02f7a40f06e",
+    "out": "58b40c84bf576e40c5b8c8df7e0543ec88f693147d7e3157a8961fc11ef9989f"
+   }
+  },
+  "karta": {
+   "avatar": {
+    "src": "aebc0d2c6d5c8a5c591075a79b7ba01dbc7edfeb785c2771cea6130a4ce844e6",
+    "out": "b61dd6200f1641467a395af2ef368bd64e0ee8726e057c23430024e303ca50a9"
+   },
+   "full": {
+    "src": "2b11bc5d2a1de3c1e7c09b83928ee1e1eddddf69fbb95d97ad19b745d15aec7f",
+    "out": "a234eb3a436c7a9080f5f2ded60c335b636d417e0a2ed5e2575bddca8bc56d02"
+   }
+  },
+  "kylan": {
+   "avatar": {
+    "src": "d9eac4d888fc0f602dc32201994a4457b9932979e45b9f341d8fb735dabd44ae",
+    "out": "297757e0c0c59f29e92ddaa53ddaefb9688ee673b080b1d9c7232cfc85ae09a2"
+   },
+   "full": {
+    "src": "54ba6858e5cf32890a214c108cd0a55a476c57f250fe9ab3a8ab9cddb893c1b7",
+    "out": "483f62bf9bcc56427dfe0b858f39276b6599a958cd71015ff34862a28f95ac2a"
+   }
+  },
+  "lia": {
+   "avatar": {
+    "src": "ead1ebab1936a81b83ba38175fa22aaad78b2af0896cf9244262566af1d05468",
+    "out": "c6d89f73cbba40e38d71e4cf91b1f8f1d4f2c8846b1fa267b324462e0e7fa495"
+   },
+   "full": {
+    "src": "415bf0ca14b5876af8c736141b1130b9ca0d5d61bef1f70555ac4f17a00bef0a",
+    "out": "5bc0b71f9a2e21551a81f839a0b589025c82bcfd98d1a7409277820cd6013f69"
+   }
+  },
+  "lumi": {
+   "avatar": {
+    "src": "e9e2987726dd3f42570a3cd41be10b4dcf15f86268ba3672229e7f7c98e444fa",
+    "out": "a4cbf10d542f9994cce5c5c2e0942199b8194630cbbec022b11aa19f8d25f28d"
+   },
+   "full": {
+    "src": "8b430fac980013776263b8784a62158eae254d562f8a603fc204a83c4127604f",
+    "out": "657b584d9476a672c9eed84bc5b6aba92e82f83d158af1571701d9a8f24095f0"
+   }
+  },
+  "moire": {
+   "avatar": {
+    "src": "9d818e6bc69f0f797ab86adb3f00f51b360b5b577b2e58eddf6fa8dcea284c8d",
+    "out": "fd7c739936810309129a1ffb996eeb4367a3557f7485a8de430ce302df2017ed"
+   },
+   "full": {
+    "src": "e247c29109c85a39fc4bc7f166fa83aa6948314f83af910aebc5927aa8f8746c",
+    "out": "b74797f731e642354e3a6d1af8bfb0df5fcfdb81e78916a57e17fbf839141a91"
+   }
+  },
+  "muse": {
+   "avatar": {
+    "src": "4e8edf6c5d53e82334649dd7adb9760d9c96261460816915c2977606ca8ca361",
+    "out": "c94c205c5632564310e4189e2b37dcfe2bdc3f517ba9bf33373dde99ace3536d"
+   },
+   "full": {
+    "src": "6b75618803cbd399b4807beb39f093e7a0a60103ae80d576333b82dfed7579b1",
+    "out": "87ca0417091514d58028fc7932aa3592aa55b0097b7b1eb8a14ed357be913448"
+   }
+  },
+  "nova": {
+   "avatar": {
+    "src": "5d68a065bcf06af56f967901ac64e9f58ba2f52de749910983d09b3086b1f323",
+    "out": "322384e8d6b9147edac00226d84d8d54c7fed07bb2d604225b7dedb3473a1b98"
+   },
+   "full": {
+    "src": "7bfac427e57c2fb10defc57ab1185eae8c78cbf42b34245ccc8e8cd54418247b",
+    "out": "260092eb2fa206d6c892aaaa52e5dbf00c201e9a279a89b4804a5c8d1552af6a"
+   }
+  },
+  "nyx": {
+   "avatar": {
+    "src": "7c3c251a11188094bf10853a45d6ddc2430ffe4774ce28c9750d717329de60b6",
+    "out": "13d7441f70921c5b253eb7a1b8a4aa27a92ba59e05c6583b0896e971f37d889d"
+   },
+   "full": {
+    "src": "c4c46374d76727f5f384bd943e7b931f09b799bf11bd46be4d8e1775d9fe58c5",
+    "out": "62ee6f84494afb9f585a7cf0f619b4b37cf92571aabc5904e2852422c480f638"
+   }
+  },
+  "ran": {
+   "avatar": {
+    "src": "e0811fdafd173b5a47fbc7ab49bca999fd1cc0e0a802c24ff8306e38714593eb",
+    "out": "dcd31fe0433c0ada8ee81bf3546b54d732a7dbf46057816400e97e53509007ed"
+   },
+   "full": {
+    "src": "d54504cdd1b317585af448b29c77c55cf32d8799720572ba3014239e5cc86f96",
+    "out": "044d65902e01a6e51ef9a84d71760ab7a108864aa0be3157759fe526f19c4edc"
+   }
+  },
+  "ria": {
+   "avatar": {
+    "src": "ec3aa083a013f6f433db138c697d6db988965cad288288d92438a26df729b8b4",
+    "out": "b341e1b727ec7833f34569128dcbe1b39fde8827b6fc49e37bbff4be97763227"
+   },
+   "full": {
+    "src": "6831d37e6ab729652bd37ecea9786548147eed92af6bf04c892af216b964b31b",
+    "out": "48dd148f50e71657044e11d9623bf1edfa12dd6678ce14b74444743dd77e1e2e"
+   }
+  },
+  "rin": {
+   "avatar": {
+    "src": "0673c3bb9947577c58ea1b3077ca954cac9cb43a92136b64b3411e3f0eed4148",
+    "out": "a78079a5f2dcee2a2cb0921039ffa002970bc494981bb7093f7ce7e3d6aab6e4"
+   },
+   "full": {
+    "src": "f599f7bd22dea954375fdb504a49b9be458de72c00e47425473d26392165dc23",
+    "out": "3781c2b86bcd9f0a43130eafc59b3667c889bea8925096f93d6a2a7c409ee799"
+   }
+  },
+  "sal": {
+   "avatar": {
+    "src": "3516fb3898f27ccd0eb3e61c95b9ab978b3ba514cbdd3d0e83c0cd282d8e73ac",
+    "out": "b9fdddcd115694897071b6e2412889a89e2ddb23e2f9cb2a7f4c92ef947183de"
+   },
+   "full": {
+    "src": "20ebdae8afceab289d5a5bc2a46c095ee09b17f8669328ada28884476771445e",
+    "out": "f5d6446b8302063e92ad80fc3fa6f6bab1bc1e5abb8c37f640c51b532c23a9e4"
+   }
+  },
+  "sasha": {
+   "avatar": {
+    "src": "b023f659552e1a55305d4aad1f3d7e8785cfb369b28fcf3780d345415ab6894e",
+    "out": "abafdcdd6aea362bfb41746f3bba7640e32d16c9cf50f7c9a2edcfe8bb28c0b7"
+   },
+   "full": {
+    "src": "b3bb7c6ecec86d2429303c5c8b06a39a94c4bf814fd96cbe6df1962626251e40",
+    "out": "a788cd35f9cca3312873a2badfb2338032670ee7e61fa3b308fbbacd2f34ba58"
+   }
+  },
+  "serena": {
+   "avatar": {
+    "src": "d523e38296ca39a0bbf208514ea60f19713c9643eee77809ae448a7464b00e50",
+    "out": "957f18366ef0d0711eddd85f6181223df2b3055b16a38d557e4e2979bf4fa327"
+   },
+   "full": {
+    "src": "594189995ce559fecc3f2d482c6b75b6248b095b269b382381f009bf6e421b70",
+    "out": "a9d30257984cef624b53ce42dc0fbbd9eb5f229ff72f7623127062f395d6357b"
+   }
+  },
+  "silva": {
+   "avatar": {
+    "src": "6f854241ec35fa654be972c70cbc871338273843baca05709ee98aa7399a492e",
+    "out": "60fa79d860def4b3b5f3be2922baa38b020dbd7d18c28fb9aec8123ff839e826"
+   },
+   "full": {
+    "src": "a4f8050a0a9864f5d4a847efb4127652e40a3d1bd9b92310f53f8f5de1ba824a",
+    "out": "0a06df4cbce4de7856e33634957fa53d31f11237f4554471ff284fdef0edc3d6"
+   }
+  },
+  "silvic": {
+   "avatar": {
+    "src": "a4e2f7d2655740bd782aa49ca94a09bf20e7e112f4d44af46cbf9ac08a199f06",
+    "out": "151f6ccb16f9f019f6c98fa3aadf2c4158536ae0385b059a226431e0bc6279cf"
+   },
+   "full": {
+    "src": "827e7b3b608c34aa847e38394ec6a1c610851fb1d32de8c424bd957190764904",
+    "out": "0eb6b28294948961b61a8dfc92e62525c362a9297d5eb1cb13221cd4300c8c92"
+   }
+  },
+  "terra": {
+   "avatar": {
+    "src": "aa9e6c80746ab1d3c4acc519787ad61d1cf2690786e834b81a11c1c374629eef",
+    "out": "6131d9df3fc4443e6fff4a894eea98e7126431b293b3c64c8182a6ce8a82a83d"
+   },
+   "full": {
+    "src": "1db12d08f27e2cef174b30ee7563d6d7cd0faa1bf2ba248f69af71fb3b100c3d",
+    "out": "dc864dd880b0cb96a872b7d3076ad51018dc3fe08f5f1895f18e9afceb5d27ba"
+   }
+  },
+  "tsumugi": {
+   "avatar": {
+    "src": "3ebd6e71b903421baa9737b7934c9d7d29df78f4eac0e8843fc3aac1393a4ea3",
+    "out": "d0816db28df4cf935ba5f5a3503270089eb9b71625d5679fb1ba0c0cd0bf15a7"
+   },
+   "full": {
+    "src": "a457801b4f6eabc207e4c655bdd96af1ccfe8930fd985bd5dfb6908e46ed1c27",
+    "out": "0926d4dd9993d49f4271682c6b5486d30fc17ab1413ac59d295cf9e67fe38976"
+   }
+  },
+  "verity": {
+   "avatar": {
+    "src": "24a4bb9d122bec352878d1353780f10f0f1c247932797bd15bc211ae3efe6bf2",
+    "out": "cdc3d5db41562819a06f3fd9561382407e127e3c66a037204d5fb5f6ca9c058c"
+   },
+   "full": {
+    "src": "0a164ca0232a17c135d8fec7797deaac5cac26b6c74b0a5a61e978cec0f0c499",
+    "out": "730dc537fe6677bd2cc08a3bc23b951bb841c7514eb0e92e2ce8a4eb42cba5ab"
+   }
+  },
+  "veronica": {
+   "avatar": {
+    "src": "f42cd22a2d155159ec27e997ff86435683287ea7a918207cf7642519c9e59c74",
+    "out": "bc5f4bb23399c814e6a37f9e9ed677ae60050a94d31977fe48a82c7d650cb66c"
+   },
+   "full": {
+    "src": "d4e43ea49d3fc8fa423f94dfc45f401066e7d8aadc7e41c7d3c44b4a1680beb2",
+    "out": "93d0d1b7fea2fbac034a8e491062875a2385bc9bd8502f46cff86aaa1c4c8568"
+   }
+  },
+  "vista": {
+   "avatar": {
+    "src": "88b5ff83bf11809613014c32e542ab2ab43d78b31ce934ec373991365177ca16",
+    "out": "fe9c8716adffc5a220f0ba18c9a115c9f72e6cd7af6998d3f9636d82630061f5"
+   },
+   "full": {
+    "src": "2b3adbbdaf1f497105d88148d1f6d24ed92133b0ce59c9ce0370c80b4dcf360f",
+    "out": "6614a46a008b254248745be62f4040fc154b6637862a45606c4b8413a8c16036"
+   }
+  },
+  "vivian": {
+   "avatar": {
+    "src": "677e8d568b85e7ca79059ce2b0377d46beb42be6efb657d5388bebd750f30f60",
+    "out": "abc10e6d3779c255b5016fb39f27c8ad30906e2ad040ee03d3480b5ea611353b"
+   },
+   "full": {
+    "src": "14e46df92a38cc74329418045105a265dbe21fd2fe35f2d54c26196071867d6e",
+    "out": "c2d413269ac19553af053c250d9b18ffdfc54e6f985a4a315fbcc0e04b84b988"
+   }
+  },
+  "yui": {
+   "avatar": {
+    "src": "7d6fa29a08f869272e1a4e126e019438d901590a18b4995c543e4573170c972c",
+    "out": "9681af93f86f8c6d9e9ccd34a49d02bc1c0164213b35709632b11e11a8fb9c5a"
+   },
+   "full": {
+    "src": "1fb33aa33a30fa1c0e7b976dc5bc22742043c13b21f85fb21aede5f7c36f1d30",
+    "out": "69a27fb3e4fb1895dc8fcec284eaed623e958d985f50a3a30734dfbff7785fca"
+   }
+  },
+  "yume": {
+   "avatar": {
+    "src": "c8ea97fc89890db6020fe72bff5e8cf190199a761430742097a38bf6e1ed3cb3",
+    "out": "88d92c86d5d8213137d1c0586071c88fd730bf702ed4bbb3ebf8a52f2e037f71"
+   },
+   "full": {
+    "src": "1d3231e66fe56cc6c949e54b680ba02c3d76b799e673015c6a5fd0da928afbc2",
+    "out": "d4b011c16a1ae7f9acbac382cebdbfc517ff6b4ac899eef3dd4379cdfaacf1af"
+   }
+  }
+ }
+}

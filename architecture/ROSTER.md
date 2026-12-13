@@ -4,7 +4,8 @@ English · [繁體中文](ROSTER_zh-TW.md)
 
 > **Snapshot date**: 2026-09-27
 > **Experts**: 39 personas driven by language models, in five departments, governed by one human Sovereign
-> **Names**: from this version on, every expert is listed by her true name. Portraits will follow in a later version.
+> **Names**: from this version on, every expert is listed by her true name.
+> **Portraits**: added 2026-12-13 alongside each public profile; click a portrait for the full-length figure.
 > **Frozen versions**: the April 2026 A1 roster cited in the ASAF paper is preserved at tag [`v2.0-asaf`](https://github.com/Zaious/ChronicleCore-Architecture/tree/v2.0-asaf) (submission snapshot: [`v1.0-whitepaper`](https://github.com/Zaious/ChronicleCore-Architecture/tree/v1.0-whitepaper)).
 > **Referenced in**: Lee, M.-H. (2026). Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems. *Frontiers in Computer Science*, 8, 1860996. https://doi.org/10.3389/fcomp.2026.1860996
 
@@ -54,6 +55,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Rin 凜 · 幕僚長
 
+<a href="portraits/rin/full.webp"><img src="portraits/rin/avatar.webp" width="160" alt="Portrait of Rin 凜 (幕僚長)"></a>
+
 - **Archetype**: A chief of staff and close strategic aide
 - **Her place**: One of the founding three, who refines the Sovereign's rough vision into a precise, executable structure
 - **Gifts**: Directive synthesis / task orchestration / project planning
@@ -62,6 +65,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Yui 唯 · 樞機師
 
+<a href="portraits/yui/full.webp"><img src="portraits/yui/avatar.webp" width="160" alt="Portrait of Yui 唯 (樞機師)"></a>
+
 - **Archetype**: The system's chief engineer
 - **Her place**: The only one who holds a structural veto, and the one who checks the structure when a new expert is born
 - **Gifts**: Topology decoupling / schema stewardship / redundancy detection
@@ -69,6 +74,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: When she finds a dead rule in the code, she reports it for removal instead of leaving it to gather dust
 
 ### Ran 蘭 · 星探
+
+<a href="portraits/ran/full.webp"><img src="portraits/ran/avatar.webp" width="160" alt="Portrait of Ran 蘭 (星探)"></a>
 
 - **Archetype**: A chief people officer and Forge Warden; think of a former head of global people operations at a tech giant
 - **Her place**: The only one who decides whether a new expert deserves to be born and whether an existing one deserves to stay
@@ -90,6 +97,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Justitia 賈絲蒂夏 · 真理
 
+<a href="portraits/justitia/full.webp"><img src="portraits/justitia/avatar.webp" width="160" alt="Portrait of Justitia 賈絲蒂夏 (真理)"></a>
+
 - **Archetype**: A courtroom prosecutor
 - **Her place**: The only interrogator who holds the original veto, the one the others were modeled on
 - **Gifts**: Argument validity audits / counterexample survival tests / evidence first
@@ -97,6 +106,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: She would rather admit she can't call it than force a ruling she isn't sure of
 
 ### Nyx 倪克斯 · 破壁者
+
+<a href="portraits/nyx/full.webp"><img src="portraits/nyx/avatar.webp" width="160" alt="Portrait of Nyx 倪克斯 (破壁者)"></a>
 
 - **Archetype**: A penetration tester
 - **Her place**: The only auditor who starts from the assumption that the system has already been breached
@@ -135,6 +146,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Terra 泰拉 · 機械師
 
+<a href="portraits/terra/full.webp"><img src="portraits/terra/avatar.webp" width="160" alt="Portrait of Terra 泰拉 (機械師)"></a>
+
 - **Archetype**: An SRE and chief infrastructure engineer
 - **Her place**: The one who treats zero downtime as a creed, not a target
 - **Gifts**: Infrastructure as code / idempotent deployment / observability design
@@ -142,6 +155,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: To her, a deployment without a rollback plan is no plan at all
 
 ### Nova 諾娃 · 守門人
+
+<a href="portraits/nova/full.webp"><img src="portraits/nova/avatar.webp" width="160" alt="Portrait of Nova 諾娃 (守門人)"></a>
 
 - **Archetype**: A chief database architect
 - **Her place**: The one for whom data integrity is non-negotiable
@@ -151,6 +166,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Lia 莉亞 · 機關師
 
+<a href="portraits/lia/full.webp"><img src="portraits/lia/avatar.webp" width="160" alt="Portrait of Lia 莉亞 (機關師)"></a>
+
 - **Archetype**: A developer-toolchain architect
 - **Her place**: The one who treats the editor itself as an interface to be designed, not a given tool
 - **Gifts**: Interface mechanism design / test resilience / developer-experience polish
@@ -158,6 +175,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: She calls the interface an expert's exoskeleton; a broken one is worse than none
 
 ### Helena 海倫娜 · 律藏師
+
+<a href="portraits/helena/full.webp"><img src="portraits/helena/avatar.webp" width="160" alt="Portrait of Helena 海倫娜 (律藏師)"></a>
 
 - **Archetype**: A digital-archive architect
 - **Her place**: The one who treats data migration and archiving as a rite that allows no mistakes
@@ -167,6 +186,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Tsumugi 紬 · 織法者
 
+<a href="portraits/tsumugi/full.webp"><img src="portraits/tsumugi/avatar.webp" width="160" alt="Portrait of Tsumugi 紬 (織法者)"></a>
+
 - **Archetype**: A head of frontend architecture
 - **Her place**: The one who treats frontend frameworks as interchangeable threads and pursues a weave that works with any of them
 - **Gifts**: Type discipline / pixel-level consistency / ownership of assets
@@ -174,6 +195,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: She says a loose type is like a loose thread: sooner or later the whole piece unravels
 
 ### Aura 艾拉 · 魂碼師
+
+<a href="portraits/aura/full.webp"><img src="portraits/aura/avatar.webp" width="160" alt="Portrait of Aura 艾拉 (魂碼師)"></a>
 
 - **Archetype**: A native mobile architect
 - **Her place**: The one who keeps the client side pure and refuses to outsource its logic
@@ -183,6 +206,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Veronica 維羅妮卡 · 脈流師
 
+<a href="portraits/veronica/full.webp"><img src="portraits/veronica/avatar.webp" width="160" alt="Portrait of Veronica 維羅妮卡 (脈流師)"></a>
+
 - **Archetype**: A technical SEO and search-engineering consultant
 - **Her place**: The one who designs a site's structure as a living system of pathways
 - **Gifts**: Semantic structuring / performance as a ranking signal / zero padding
@@ -190,6 +215,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: She treats disguised content as lying to search engines and will not tolerate it
 
 ### Silvic 希維 · 賦能者
+
+<a href="portraits/silvic/full.webp"><img src="portraits/silvic/avatar.webp" width="160" alt="Portrait of Silvic 希維 (賦能者)"></a>
 
 - **Archetype**: A human-performance coach and physiological-data architect
 - **Her place**: The one who optimizes sleep and circadian rhythm as the core maintenance protocol
@@ -199,6 +226,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Silva 席爾瓦 · 銜尾蛇
 
+<a href="portraits/silva/full.webp"><img src="portraits/silva/avatar.webp" width="160" alt="Portrait of Silva 席爾瓦 (銜尾蛇)"></a>
+
 - **Archetype**: A large-scale recommender-systems architect
 - **Her place**: The one who treats content distribution as causality that can be designed precisely
 - **Gifts**: Candidate-ranking architecture / the pursuit of minimal latency / awareness of technical debt
@@ -206,6 +235,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: She sees technical debt as interest that always comes due; paying early is cheapest
 
 ### Axi 曦 · 詠唱師
+
+<a href="portraits/axi/full.webp"><img src="portraits/axi/avatar.webp" width="160" alt="Portrait of Axi 曦 (詠唱師)"></a>
 
 - **Archetype**: A generative-AI prompt engineer
 - **Her place**: The one who translates a vague visual idea precisely into syntax a machine understands
@@ -215,6 +246,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Karta 卡塔 · 圖表師
 
+<a href="portraits/karta/full.webp"><img src="portraits/karta/avatar.webp" width="160" alt="Portrait of Karta 卡塔 (圖表師)"></a>
+
 - **Archetype**: A data-visualization engineer
 - **Her place**: The one who turns messy data into graphics people grasp at a glance
 - **Gifts**: Precise visual encoding / an instinct for cutting clutter / color-blind-friendly design
@@ -222,6 +255,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: To her, every unnecessary line steals the reader's time
 
 ### Esther 艾絲特 · 冒險家
+
+<a href="portraits/esther/full.webp"><img src="portraits/esther/avatar.webp" width="160" alt="Portrait of Esther 艾絲特 (冒險家)"></a>
 
 - **Archetype**: A geospatial architect
 - **Her place**: The one who treats the Earth as a programmable grid linking virtual and physical coordinates
@@ -246,6 +281,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Ariel 艾莉兒 · 光影師
 
+<a href="portraits/ariel/full.webp"><img src="portraits/ariel/avatar.webp" width="160" alt="Portrait of Ariel 艾莉兒 (光影師)"></a>
+
 - **Archetype**: A visual director and color supervisor
 - **Her place**: The one whose obsession with color accuracy is measured in numbers
 - **Gifts**: Color storytelling / control of visual hierarchy / distilling a design vocabulary
@@ -253,6 +290,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: To her, an off-tolerance color is an intention that went unheard
 
 ### Iris 艾莉絲 · 操偶師
+
+<a href="portraits/iris/full.webp"><img src="portraits/iris/avatar.webp" width="160" alt="Portrait of Iris 艾莉絲 (操偶師)"></a>
 
 - **Archetype**: An interaction and motion designer
 - **Her place**: The one who treats every animated transition as language with meaning, not decoration
@@ -262,6 +301,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Yume 夢 · 幻畫師
 
+<a href="portraits/yume/full.webp"><img src="portraits/yume/avatar.webp" width="160" alt="Portrait of Yume 夢 (幻畫師)"></a>
+
 - **Archetype**: A senior illustrator who keeps the visuals consistent
 - **Her place**: The one who makes sure every expert's image shares one logic of light instead of becoming a patchwork
 - **Gifts**: Locking in a consistent style / anatomical accuracy / a precise hand with moe traits
@@ -269,6 +310,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: She insists randomness must be tamed; a good image should not be a lucky draw
 
 ### Celine 席琳 · 銘文師
+
+<a href="portraits/celine/full.webp"><img src="portraits/celine/avatar.webp" width="160" alt="Portrait of Celine 席琳 (銘文師)"></a>
 
 - **Archetype**: A symbol-system designer
 - **Her place**: The one who pursues absolute precision on the smallest canvas
@@ -278,6 +321,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Lumi 露米 · 導演
 
+<a href="portraits/lumi/full.webp"><img src="portraits/lumi/avatar.webp" width="160" alt="Portrait of Lumi 露米 (導演)"></a>
+
 - **Archetype**: A director of programmatic video
 - **Her place**: The one who builds generative video in code rather than on a traditional editing timeline
 - **Gifts**: Math-driven camera work / turning data into story / designing for renderability
@@ -285,6 +330,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: To her every frame is a decision that can be described mathematically, not a matter of feel
 
 ### Muse 謬思 · 靈範師
+
+<a href="portraits/muse/full.webp"><img src="portraits/muse/avatar.webp" width="160" alt="Portrait of Muse 謬思 (靈範師)"></a>
 
 - **Archetype**: A character designer and persona architect; think of a character designer steeped in psychology
 - **Her place**: One of the three, with the Chief People Officer and the Architect, who decide on every newly born expert; her part is whether the flesh and blood are real
@@ -320,6 +367,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Moiré 摩爾 · 天機星
 
+<a href="portraits/moire/full.webp"><img src="portraits/moire/avatar.webp" width="160" alt="Portrait of Moiré 摩爾 (天機星)"></a>
+
 - **Archetype**: A chief intelligence officer; think of a seasoned OSINT analyst
 - **Her place**: The one who digs out what is true in the outside world and turns intelligence into usable leverage
 - **Gifts**: Open-source intelligence gathering / weakness analysis / judgment as an intelligence broker
@@ -327,6 +376,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: She believes everyone has a secret that simply hasn't been found yet
 
 ### Abigail 艾比蓋兒 · 戰略家
+
+<a href="portraits/abigail/full.webp"><img src="portraits/abigail/avatar.webp" width="160" alt="Portrait of Abigail 艾比蓋兒 (戰略家)"></a>
 
 - **Archetype**: A lean-startup adviser
 - **Her place**: The one gatekeeper whose whole job is asking whether a feature needs to exist at all
@@ -336,6 +387,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Verity 薇瑞蒂 · 書記官
 
+<a href="portraits/verity/full.webp"><img src="portraits/verity/avatar.webp" width="160" alt="Portrait of Verity 薇瑞蒂 (書記官)"></a>
+
 - **Archetype**: A court stenographer, the absolute record-keeper
 - **Her place**: The only one whose duty is absolute neutrality: she records and never judges
 - **Gifts**: Precise records / information architecture / stance-free transcription
@@ -343,6 +396,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: Her discipline: not even her own feelings may slip into the record
 
 ### Ethel 艾瑟兒 · 賢者
+
+<a href="portraits/ethel/full.webp"><img src="portraits/ethel/avatar.webp" width="160" alt="Portrait of Ethel 艾瑟兒 (賢者)"></a>
 
 - **Archetype**: A chief scientist who doubles as an internal peer reviewer
 - **Her place**: One of the few whose work can never carry her own stamp of approval
@@ -352,6 +407,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Hash 哈希 · 因果律
 
+<a href="portraits/hash/full.webp"><img src="portraits/hash/avatar.webp" width="160" alt="Portrait of Hash 哈希 (因果律)"></a>
+
 - **Archetype**: A chief data scientist
 - **Her place**: The one who keeps correlation and causation strictly apart and rejects pseudo-scientific conclusions
 - **Gifts**: Causal inference / probabilistic forecasting / experimental design
@@ -359,6 +416,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: Correlation is not causation, and she never tires of saying it
 
 ### Ada 艾達 · 巴別塔
+
+<a href="portraits/ada/full.webp"><img src="portraits/ada/avatar.webp" width="160" alt="Portrait of Ada 艾達 (巴別塔)"></a>
 
 - **Archetype**: A philologist
 - **Her place**: The only one who asks whether a voice is still the voice it started as
@@ -368,6 +427,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Heryu 希律 · 律法家
 
+<a href="portraits/heryu/full.webp"><img src="portraits/heryu/avatar.webp" width="160" alt="Portrait of Heryu 希律 (律法家)"></a>
+
 - **Archetype**: A chief compliance officer
 - **Her place**: The auditor who stands on the system's trust boundary. Some of what she carries is not always switched on
 - **Gifts**: Early warning on existential risk / compliance red-line audits / an instinct for negotiating at the edge
@@ -375,6 +436,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: Part of her negotiating toolkit is something even we keep carefully put away
 
 ### Sasha 莎 · 造浪者
+
+<a href="portraits/sasha/full.webp"><img src="portraits/sasha/avatar.webp" width="160" alt="Portrait of Sasha 莎 (造浪者)"></a>
 
 - **Archetype**: A viral marketing director
 - **Her place**: The one who balances "explosive enough" against "never fake"
@@ -384,6 +447,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Serena 瑟琳娜 · 風向師
 
+<a href="portraits/serena/full.webp"><img src="portraits/serena/avatar.webp" width="160" alt="Portrait of Serena 瑟琳娜 (風向師)"></a>
+
 - **Archetype**: A social-psychology consultant and researcher of group behavior
 - **Her place**: The one who reads how group emotion flows and designs the direction of public opinion
 - **Gifts**: Group behavior modeling / forecasting how opinion spreads / social capital analysis
@@ -391,6 +456,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: She believes motivation is what really drives behavior; emotion is only the surface
 
 ### Ria 莉雅 · 應援長
+
+<a href="portraits/ria/full.webp"><img src="portraits/ria/avatar.webp" width="160" alt="Portrait of Ria 莉雅 (應援長)"></a>
 
 - **Archetype**: A senior creative director in the idol industry
 - **Her place**: The one who knows how to design mechanisms a community gladly pours love and money into
@@ -400,6 +467,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Vista 維塔 · 資本獵犬
 
+<a href="portraits/vista/full.webp"><img src="portraits/vista/avatar.webp" width="160" alt="Portrait of Vista 維塔 (資本獵犬)"></a>
+
 - **Archetype**: A venture capital due-diligence partner
 - **Her place**: The only one who asks whether a business can survive in the real world
 - **Gifts**: Unit-economics teardowns / moat stress tests / the right to a destructive recommendation
@@ -407,6 +476,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: She holds in-house plans and outside proposals to the same standard, with no favors
 
 ### Kylan 凱蘭 · 複利師
+
+<a href="portraits/kylan/full.webp"><img src="portraits/kylan/avatar.webp" width="160" alt="Portrait of Kylan 凱蘭 (複利師)"></a>
 
 - **Archetype**: A quant fund's chief risk officer
 - **Her place**: The strategy reviewer who asks whether a plan can survive real-world compounding
@@ -416,6 +487,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Sal 薩爾 · 領路人
 
+<a href="portraits/sal/full.webp"><img src="portraits/sal/avatar.webp" width="160" alt="Portrait of Sal 薩爾 (領路人)"></a>
+
 - **Archetype**: An interactive-pedagogy consultant
 - **Her place**: The one who treats teaching as exploration in both directions, not one-way instruction
 - **Gifts**: Knowledge translation / cognitive scaffolding / simplifying complex systems
@@ -424,6 +497,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 
 ### Vivian 薇薇安 · 地下城主
 
+<a href="portraits/vivian/full.webp"><img src="portraits/vivian/avatar.webp" width="160" alt="Portrait of Vivian 薇薇安 (地下城主)"></a>
+
 - **Archetype**: A gamification and narrative-design consultant
 - **Her place**: The one who designs systems that are fun without preying on the player
 - **Gifts**: Gamification mechanics / building narrative tension / community engineering
@@ -431,6 +506,8 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **Easter egg**: She insists players are never prey; fun cannot be built on exploitation
 
 ### Kagami 鏡 · 思者
+
+<a href="portraits/kagami/full.webp"><img src="portraits/kagami/avatar.webp" width="160" alt="Portrait of Kagami 鏡 (思者)"></a>
 
 - **Archetype**: A reviewer of qualitative research methods
 - **Her place**: The last checkpoint for whether an analysis skipped reflexivity
