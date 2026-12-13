@@ -68,11 +68,11 @@
       "table": {
         "doc": "../INFRASTRUCTURE_zh-TW.md",
         "heading": "## 節點總覽",
-        "title": "ChronicleCore 帝國基礎設施 · 節點總覽(快照 {snapshot})",
+        "title": "ChronicleCore 帝國基礎設施 · 節點總覽（快照 {snapshot}）",
         "footer": "go.chroniclecore.com/infra"
       },
-      "table_src": "57903fea2c02618fb61e0972a38bdc9a6154a671a614662a1055f6ff9d91bcf0",
-      "light_png": "17f6aa5fb2629febef8ce5835c2b4d1088b86929112afc00cd69e7820f2ec46e"
+      "table_src": "f2b4dd71a749966723726b62800048a50dafa03f4a2bd93f9863f5b3937a4618",
+      "light_png": "2f24103abfcde4c61e91bbd93a81089b6b9e25a6f8b92835ec9d18f25d720536"
     },
     "forge-hardware_zh-TW": {
       "drawing": "forge-hardware.draw.json",

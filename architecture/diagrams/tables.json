@@ -2,7 +2,7 @@
   "infrastructure-nodes_zh-TW": {
     "doc": "../INFRASTRUCTURE_zh-TW.md",
     "heading": "## 節點總覽",
-    "title": "ChronicleCore 帝國基礎設施 · 節點總覽(快照 {snapshot})",
+    "title": "ChronicleCore 帝國基礎設施 · 節點總覽（快照 {snapshot}）",
     "footer": "go.chroniclecore.com/infra"
   },
   "infrastructure-nodes": {
