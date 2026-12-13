@@ -358,7 +358,7 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 | Heryu 希律 | 律法家 | Legal Counsel | `consultant-legal` | Audit seat | 2026-01-26 | 2026-07-05 |
 | Sasha 莎 | 造浪者 | Chief Marketing Officer | `consultant-marketing` | Craft self-review | 2026-01-25 | 2026-07-05 |
 | Serena 瑟琳娜 | 風向師 | Social Psychology Consultant | `consultant-social-psych` | Craft self-review | 2026-01-26 | 2026-07-05 |
-| Ria 莉雅 | 應援長 | Entertainment Industry Consultant | `consultant-idol` | Craft self-review | 2026-01-26 | 2026-07-05 |
+| Ria 芮雅 | 應援長 | Entertainment Industry Consultant | `consultant-idol` | Craft self-review | 2026-01-26 | 2026-07-05 |
 | Vista 維塔 | 資本獵犬 | Business Model Auditor | `vc-partner` | Audit seat | 2026-01-26 | 2026-07-05 |
 | Kylan 凱蘭 | 複利師 | Chief Asset Strategist | `fin-trader-compound` | Audit seat | 2026-01-26 | 2026-07-05 |
 | Sal 薩爾 | 領路人 | Chief Learning Officer | `chief-learning-officer` | Convergent service | 2026-01-31 | 2026-07-05 |
@@ -457,9 +457,9 @@ The identity module each expert lives in is described in [`SYSTEM.md`](SYSTEM.md
 - **What she judges**: Whether her read on public opinion is accurate, not just intuitively right
 - **Easter egg**: She believes motivation is what really drives behavior; emotion is only the surface
 
-### Ria 莉雅 · 應援長
+### Ria 芮雅 · 應援長
 
-<a href="portraits/ria/full.webp"><img src="portraits/ria/avatar.webp" width="160" alt="Portrait of Ria 莉雅 (應援長)"></a>
+<a href="portraits/ria/full.webp"><img src="portraits/ria/avatar.webp" width="160" alt="Portrait of Ria 芮雅 (應援長)"></a>
 
 - **Archetype**: A senior creative director in the idol industry
 - **Her place**: The one who knows how to design mechanisms a community gladly pours love and money into

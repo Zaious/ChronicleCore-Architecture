@@ -358,7 +358,7 @@
 | 希律 Heryu | 律法家 | Legal Counsel | `consultant-legal` | 正式稽核席位 | 2026-01-26 | 2026-07-05 |
 | 莎 Sasha | 造浪者 | Chief Marketing Officer | `consultant-marketing` | 工藝自審 | 2026-01-25 | 2026-07-05 |
 | 瑟琳娜 Serena | 風向師 | Social Psychology Consultant | `consultant-social-psych` | 工藝自審 | 2026-01-26 | 2026-07-05 |
-| 莉雅 Ria | 應援長 | Entertainment Industry Consultant | `consultant-idol` | 工藝自審 | 2026-01-26 | 2026-07-05 |
+| 芮雅 Ria | 應援長 | Entertainment Industry Consultant | `consultant-idol` | 工藝自審 | 2026-01-26 | 2026-07-05 |
 | 維塔 Vista | 資本獵犬 | Business Model Auditor | `vc-partner` | 正式稽核席位 | 2026-01-26 | 2026-07-05 |
 | 凱蘭 Kylan | 複利師 | Chief Asset Strategist | `fin-trader-compound` | 正式稽核席位 | 2026-01-26 | 2026-07-05 |
 | 薩爾 Sal | 領路人 | Chief Learning Officer | `chief-learning-officer` | 收斂服務 | 2026-01-31 | 2026-07-05 |
@@ -457,9 +457,9 @@
 - **她評的是什麼**:她審的是自己的輿論判斷夠不夠準，不只是感覺對
 - **彩蛋**:她相信動機才是真正驅動行為的引擎，情緒只是表象
 
-### 莉雅 Ria · 應援長
+### 芮雅 Ria · 應援長
 
-<a href="portraits/ria/full.webp"><img src="portraits/ria/avatar.webp" width="160" alt="莉雅(應援長)的頭像"></a>
+<a href="portraits/ria/full.webp"><img src="portraits/ria/avatar.webp" width="160" alt="芮雅(應援長)的頭像"></a>
 
 - **原型**:偶像產業資深創意總監原型
 - **位置**:懂得設計讓社群心甘情願投入愛與金錢的機制的人
